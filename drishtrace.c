@@ -109,8 +109,10 @@ int main() {
         line[strcspn(line, "\r\n")] = 0;
         if (strlen(line) == 0 || line[0] == '#') continue;
 
-        char *name = strtok(line, "|");
-        char *url = strtok(NULL, "|");
+        char *saveptr;
+char *name = strtok_r(line, "|", &saveptr);
+char *url = strtok_r(NULL, "|", &saveptr);
+
         if (name && url && strstr(url, "%s") != NULL) {
             strncpy(sites[total_sites].name, name, sizeof(sites[total_sites].name) - 1);
             strncpy(sites[total_sites].url, url, sizeof(sites[total_sites].url) - 1);
