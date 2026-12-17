@@ -58,7 +58,7 @@ $ ./drishtrace
 % ./drishtrace
 ```
 
-🪟 Installation & Usage (Windows - CMD)
+### 🪟 Installation & Usage (Windows - CMD)
 
 Prerequisites:
 
