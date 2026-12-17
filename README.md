@@ -17,12 +17,12 @@ A stealthy, ultra-high-speed **Multi-Threaded OSINT Username Reconnaissance Tool
 
 ### 🐧 Installation & Usage (Kali Linux - Root)
 ```bash
-# apt update && apt install -y git gcc libcurl4-openssl-dev python3
-# git clone https://github.com/aryanrana892/DrishTrace.git
-# cd DrishTrace
-# python3 update_sites.py
-# gcc drishtrace.c -o drishtrace -lcurl -pthread
-# ./drishtrace
+$ apt update && apt install -y git gcc libcurl4-openssl-dev python3
+$ git clone https://github.com/aryanrana892/DrishTrace.git
+$ cd DrishTrace
+$ python3 update_sites.py
+$ gcc drishtrace.c -o drishtrace -lcurl -pthread
+$ ./drishtrace
 ```
 
 ### 📱 Installation & Usage (Termux - Android)
