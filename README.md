@@ -58,16 +58,24 @@ $ ./drishtrace
 % ./drishtrace
 ```
 
-### 🪟 Installation & Usage (Windows - MSYS2 MinGW64)
-*(Install MSYS2 from msys2.org, open the **MSYS2 MINGW64** terminal, and run)*:
-```bat
-> pacman -Syu --noconfirm
-> pacman -S --noconfirm git mingw-w64-x86_64-gcc mingw-w64-x86_64-curl python
+🪟 Installation & Usage (Windows - CMD)
+
+Prerequisites:
+
+- Git
+- Python 3
+- GCC Compiler (MinGW-w64)
+- libcurl development library
+
+Note: Make sure GCC, libcurl and Git are properly installed and configured in your Windows PATH.
+
+Open Windows CMD and run:
+
 > git clone https://github.com/aryanrana892/DrishTrace.git
 > cd DrishTrace
 > python update_sites.py
 > gcc drishtrace.c -o drishtrace.exe -lcurl -pthread
-> ./drishtrace.exe
+> drishtrace.exe
 
 ```
 
