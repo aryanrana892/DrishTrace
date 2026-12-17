@@ -1,3 +1,11 @@
+## Project Information
+
+Project Name: DrishTrace
+Developer: Aryan Rana
+Language: C
+Category: OSINT
+Repository: https://github.com/aryanrana892/DrishTrace
+
 # DrishTrace ☠️
 
 A stealthy, ultra-high-speed **Multi-Threaded OSINT Username Reconnaissance Tool** built in **C Language** using `libcurl` and `pthreads` for **Kali Linux, Termux, macOS, and Windows**. Traces digital footprints across **700+ verified websites** including Instagram, Snapchat, GitHub, Reddit, and more.
