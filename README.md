@@ -1,8 +1,11 @@
 ## Project Information
 
 Project Name: DrishTrace
+
 Developer: Aryan Rana
+
 Language: C
+
 Category: OSINT
 Repository: https://github.com/aryanrana892/DrishTrace
 
