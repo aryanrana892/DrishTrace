@@ -4,9 +4,10 @@ Project Name: DrishTrace
 
 Developer: Aryan Rana
 
-Language: C
+Language: C, python
 
 Category: OSINT
+
 Repository: https://github.com/aryanrana892/DrishTrace
 
 # DrishTrace ☠️
