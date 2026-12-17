@@ -70,6 +70,7 @@ Prerequisites:
 Note: Make sure GCC, libcurl and Git are properly installed and configured in your Windows PATH.
 
 Open Windows CMD and run:
+```cmd
 
 > git clone https://github.com/aryanrana892/DrishTrace.git
 > cd DrishTrace
