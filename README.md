@@ -58,7 +58,7 @@ $ ./drishtrace
 % ./drishtrace
 ```
 
-### 🪟 Installation & Usage (Windows - CMD)
+### 🖥 Installation & Usage (Windows - CMD)
 
 Prerequisites:
 
@@ -81,4 +81,4 @@ Open Windows CMD and run:
 ```
 
 ---
-*Made by: Aryan Rana*
+**Made by: Aryan Rana**
